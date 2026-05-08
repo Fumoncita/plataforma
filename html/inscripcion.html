@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripción a Programas</title>
+    <link rel="stylesheet" href="/styles.css/inscripcion.css">
+</head>
+<body>
+    <header>
+        <div>
+            <img src="/img/icono.png" alt="Logo SENA">
+            <h1>Centro de Formación CIGEC</h1>
+        </div>
+        <div class="tema-flotante">
+            <button onclick="temaClaro()">☀️</button>
+            <button onclick="temaOscuro()">🌙</button>
+        </div>
+    </header>
+        <div>
+            <h1>INSCRIPCIÓN Al PROGRAMA</h1>
+            <p id="programaSeleccionado"></p>
+        </div>
+
+        <main>
+            <fieldset>
+                <legend>Programa seleccionado</legend>     
+                <div>
+                    <label for="modalidad">Modalidad</label>
+                    <select name="modalidad" id="modalidad" required>
+                        <option value="">Seleccione...</option>
+                        <option value="presencial">Presencial</option>
+                        <option value="virtual">Virtual</option>
+                        <option value="distancia">A distancia</option>
+                   </select>
+                </div>
+
+                <div>
+                    <label for="jornada">Jornada</label>
+                    <select name="jornada" id="jornada" required>
+                        <option value="">Seleccione...</option>
+                        <option value="diurna">Diurna</option>
+                        <option value="mixta">Mixta</option>
+                        <option value="nocturna">Nocturna</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="departamento">Departamento</label>
+                    <select name="departamento" id="departamento" required>
+                        <option value="">Seleccione...</option>
+                        <option value="Cesar">Cesar</option>
+                        <option value="Atlantico">Atlántico</option>
+                        <option value="Bolivar">Bolívar</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="ciudad">Ciudad</label>
+                    <input type="text" id="ciudad" required>
+                </div>
+            </fieldset>
+        
+            <button type="button" id="inscribir">Inscribirse</button>
+        
+            <div id="mensajeExito" style="display:none; padding:10px; background:#d4edda; color:#155724; margin:10px 0;"></div>
+        
+            <button id="volverProgramas" style="display:none; margin-top:10px;">Volver a programas</button>
+        </main>
+
+    <footer>
+        <p>© 2026 Centro de Formación CIGEC</p>
+    </footer>
+    <script src="/js/tema.js"></script>
+    <script src="/js/inscripcion.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Usuario</title>
+    <link rel="stylesheet" href="/styles.css/registro.css">
+</head>
+<body>
+    <header>
+        <div>
+            <img src="/img/icono.png" alt="Logo SENA">
+            <h1>Centro de Formación CIGEC</h1>
+        </div>
+        <div class="tema-flotante">
+            <button onclick="temaClaro()">☀️</button>
+            <button onclick="temaOscuro()">🌙</button>
+        </div>
+    </header>
+    <main>
+        <div>
+            <h1>Bienvenido al portal de registro</h1>
+        </div>
+        <fieldset>
+            <legend>Datos Personales</legend>
+            <div>
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" required>
+            </div>
+
+            <div>
+                <label for="edad">Edad</label>
+                <input type="number" id="edad" name="edad" min="0" required>
+            </div>
+
+            <div>
+                <label for="genero">Genero</label>
+                <select name="genero" id="genero" required>
+                    <option value="">Seleccione...</option>
+                    <option value="femenino">Femenino</option>
+                    <option value="masculino">Masculino</option>
+                    <option value="prefiero">Prefiero no decirlo</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="cedula">Cédula</label>
+                <input type="text" id="cedula" required>
+            </div>
+
+            <div>
+                <label for="nacimiento">Fecha de nacimiento</label>
+                <input type="date" id="nacimiento" required>
+            </div>
+
+            <div>
+                <label for="expedicion">Fecha de expedición</label>
+                <input type="date" id="expedicion" required>
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>Informacion de Contacto</legend>
+            <div>
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" pattern="3[0-9]{9}" required>
+            </div>
+              <div>
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" required>
+            </div>
+        </fieldset>
+        <button type="button" id="registrar">Registrarse</button>
+        <div id="mensajeRegistro" style="display:none; padding:10px; margin-top:10px; background:#d4edda; color:#155724; border-radius:5px;"></div>
+    </main>
+    <footer>
+        <p>© 2026 Centro de Formación CIGEC</p>
+    </footer>
+    <script src="/js/tema.js"></script>
+    <script src="/js/registro.js"></script>
+</body>
+</html>

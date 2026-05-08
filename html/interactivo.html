@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactivo - Control de Asistencia</title>
+    <link rel="stylesheet" href="/styles.css/interactivo.css">
+</head>
+
+<body>
+    <header>
+        <div>
+            <img src="/img/icono.png" alt="Logo SENA">
+            <h1>Centro de Formación CIGEC</h1>
+        </div>
+
+        <div class="acciones-header">
+
+            <div class="usuario-sesion">
+                <p id="usuarioActivo"></p>
+                <button id="cerrarSesion" type="button">Cerrar sesión</button>
+            </div>
+
+            <div class="tema-flotante">
+                <button onclick="temaClaro()">☀️</button>
+                <button onclick="temaOscuro()">🌙</button>
+            </div>
+
+        </div>
+    </header>
+    <main>
+        <h1>Control de Asistencia de Estudiantes</h1>
+        <section>
+            <h2>Sistema de registro académico de estudiante</h2>
+            <form>
+                <fieldset>
+                    <legend>Datos del estudiante</legend>
+
+                    <div>
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre">
+                    </div>
+
+                    <div>
+                        <label for="cedula">Cédula</label>
+                        <input type="text" id="cedula" name="cedula">
+                    </div>
+
+                    <div>
+                        <label for="ficha">Número de ficha</label>
+                        <input type="text" id="ficha" name="ficha">
+                    </div>
+
+                    <div>
+                        <label for="programa">Programa</label>
+                        <select name="programa" id="programa" required>
+                            <option value="">Seleccione...</option>
+                            <option value="sistemas">Técnico De Sistemas</option>
+                            <option value="software">Análisis y Desarrollo De Software</option>
+                            <option value="multimedia">Desarrollo Multimedia y Web</option>
+                            <option value="redes">Gestión de Redes de Datos</option>
+                            <option value="animacion">Animación 3D</option>
+                            <option value="seguridad">Seguridad Digital</option>
+                        </select>
+                    </div>
+                </fieldset>
+                <div>
+                    <button type="button" id="btnAgregar">Agregar estudiante</button>
+                    <p id="mensaje">Esperando acción...</p>
+                </div>
+            </form>
+        </section>
+        <section id="reportePDF">
+            <h2>Lista de asistencia</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Cédula</th>
+                        <th>Ficha</th>
+                        <th>Programa</th>
+                        <th>Asistencia</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaEstudiantes"></tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="6" id="totalEstudiantes">Total de estudiantes: 0</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+        <div class="acciones-tabla">
+            <button id="btnPDF" type="button">Descargar PDF</button>
+        </div>
+    </main>
+    <footer>
+        <p>© 2026 Centro de Formación CIGEC</p>
+    </footer>
+    <script src="/js/tema.js"></script>
+    <script src="/js/interactivo.js"></script>
+</body>
+</html>

@@ -1,0 +1,209 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* PALETA SUAVE */
+:root {
+    --verde-base: #3f8f3f;
+    --verde-claro: #6fbf73;
+    --verde-suave: #eef7ee;
+
+    --gris-fondo: #f5f7f9;
+    --gris-borde: #d6dce2;
+
+    --texto: #222;
+    --blanco: #ffffff;
+}
+
+/* BODY */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--gris-fondo);
+    color: var(--texto);
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(90deg, var(--verde-suave), var(--blanco));
+    border-bottom: 2px solid var(--verde-base);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 10px 20px;
+}
+
+/* LOGO + TITULO */
+header div:first-child {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header img {
+    width: 35px;
+}
+
+header h1 {
+    font-size: 1.1rem;
+    color: var(--verde-base);
+    font-weight: 600;
+}
+
+/* TEMA */
+.tema-flotante {
+    display: flex;
+    gap: 8px;
+}
+
+.tema-flotante button {
+    background: rgba(63, 143, 63, 0.08);
+    border: 1px solid rgba(63, 143, 63, 0.2);
+    color: var(--verde-base);
+
+    padding: 6px 10px;
+    border-radius: 20px;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.tema-flotante button:hover {
+    background: rgba(63, 143, 63, 0.15);
+    transform: scale(1.05);
+}
+
+/* TITULO */
+body > div {
+    text-align: center;
+    margin: 18px 0;
+}
+
+body > div h1 {
+    font-size: 1.4rem;
+    color: var(--verde-base);
+}
+
+/* MAIN MÁS REDUCIDO */
+main {
+    max-width: 520px;   /* 👈 más pequeño */
+    margin: 20px auto;
+    padding: 0 12px;
+}
+
+/* FIELDSET */
+fieldset {
+    border: 1px solid var(--gris-borde);
+    border-radius: 8px;
+    padding: 14px;
+    margin-bottom: 18px;
+    background: var(--blanco);
+}
+
+/* CAMPOS */
+fieldset div {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+/* LABEL */
+label {
+    margin-bottom: 4px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* INPUTS MÁS PEQUEÑOS */
+input,
+select {
+    padding: 8px;
+    border: 1px solid var(--gris-borde);
+    border-radius: 6px;
+
+    width: 85%;          /* 👈 más reducido */
+    margin: 0 auto;
+
+    font-size: 0.9rem;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: var(--verde-base);
+    box-shadow: 0 0 0 2px rgba(63, 143, 63, 0.15);
+}
+
+/* BOTÓN MÁS PEQUEÑO */
+button#inscribir {
+    display: block;
+    margin: 14px auto;
+
+    width: 55%;          /* 👈 más pequeño aún */
+    max-width: 180px;
+
+    background: linear-gradient(180deg, var(--verde-claro), var(--verde-base));
+    color: white;
+
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: 0.2s;
+}
+
+button#inscribir:hover {
+    transform: translateY(-1px);
+    background: linear-gradient(180deg, var(--verde-base), #2f6f2f);
+}
+
+/* MENSAJE */
+#mensajeExito {
+    text-align: center;
+    font-size: 0.85rem;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: var(--blanco);
+    color: #666;
+    margin-top: 30px;
+}
+
+/* TEMA OSCURO */
+body.oscuro {
+    background: #121212;
+    color: #eaeaea;
+}
+
+body.oscuro section {
+    background: #1e1e1e;
+    border-color: #2a2a2a;
+}
+
+body.oscuro header {
+    background: linear-gradient(90deg, #1b2b1b, #111);
+    border-bottom: 3px solid var(--verde-base);
+}
+
+body.oscuro footer {
+    background: #1a1a1a;
+    color: #ccc;
+    border-top: 1px solid #2a2a2a;
+}
+
+body.oscuro input,
+body.oscuro select,
+body.oscuro textarea {
+    background: #2a2a2a;
+    color: #fff;
+    border-color: #444;
+}

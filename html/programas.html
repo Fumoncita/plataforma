@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programas de Formación</title>
+    <link rel="stylesheet" href="/styles.css/programas.css">
+</head>
+<body>
+     <header>
+        <div>
+            <img src="/img/icono.png" alt="Logo SENA">
+            <h1>Centro de Formación CIGEC</h1>
+        </div>
+
+        <div>
+            <p id="usuarioActivo"></p>
+            <button id="cerrarSesion">Cerrar sesión</button>
+        </div>
+    </header>
+    <nav aria-label="menú principal">
+        <ul>
+            <li><a href="/index.html">Inicio</a></li>
+            <li><a href="programas.html">Programas</a></li>
+            <li><a href="multimedia.html">Multimedia</a></li>
+        </ul>
+        <div class="tema-flotante">
+            <button onclick="temaClaro()">☀️</button>
+            <button onclick="temaOscuro()">🌙</button>
+        </div>
+    </nav>
+    
+    <div id="mensajeLogout" style="display:none; padding:10px; margin-top:10px; border-radius:5px;"></div>
+
+    <main>
+        <section>
+            <h2>Programas de Formación disponibles</h2>
+            <p>Elige el programa en el que deseas inscribirte.</p>
+        </section>
+
+        <section>
+            <div>
+                <label>
+                    <h3>Técnico de Sistemas</h3>
+                    <p>Mantenimiento, soporte y administración de equipos informáticos.</p>
+                    <input type="radio" name="programa" value="Técnico de Sistemas">
+                </label>
+            </div>
+
+            <div>
+                <label>
+                    <h3>Análisis y Desarrollo de Software</h3>
+                    <p>Creación de aplicaciones, lógica de programación y desarrollo web.</p>
+                    <input type="radio" name="programa" value="Análisis y Desarrollo de Software">
+                </label>
+            </div>
+
+            <div>
+                <label>
+                    <h3> Implementación y Gestión de Bases de Datos</h3>
+                    <p>Diseño digital, contenido interactivo y páginas web.</p>
+                    <input type="radio" name="programa" value="Desarrollo Multimedia y Web">
+                </label>
+            </div>
+
+            <div>
+                <label>
+                    <h3>Marketing Digital</h3>
+                    <p>Administración de redes y conectividad de sistemas.</p>
+                    <input type="radio" name="programa" value="Gestión de Redes de Datos">
+                </label>
+            </div>
+
+            <div>
+                <label>
+                    <h3>Animación 3D</h3>
+                    <p>Modelado, animación y diseño en tres dimensiones.</p>
+                    <input type="radio" name="programa" value="Animación 3D">
+                </label>
+            </div>
+
+            <div>
+                <label>
+                    <h3>Seguridad Digital</h3>
+                    <p>Protección de sistemas y datos contra amenazas informáticas.</p>
+                    <input type="radio" name="programa" value="Seguridad Digital">
+                </label>
+            </div>
+            <button id="btnPrograma">Continuar inscripción</button>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Centro de Formación CIGEC</p>
+    </footer>
+    <script src="/js/tema.js"></script>
+    <script src="/js/programas.js"></script>
+    <script src="/js/authcerrar.js"></script>
+</body>
+</html>

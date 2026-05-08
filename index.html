@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - Portal CIGEC</title>
+    <link rel="stylesheet" href="/styles.css/index.css">
+</head>
+<body>
+    <header>
+        <div>
+            <img src="/img/icono.png" alt="Logo SENA">
+            <h1>Centro de Formación CIGEC</h1>
+        </div>
+
+        <div>
+            <button id="registrate" onclick="window.location.href='/html/registro.html'">Registrate</button>
+            <button id="acceder">Acceder</button>
+            <p id="usuarioActivo"></p>
+            <button id="cerrarSesion" type="button">Cerrar sesión</button>
+        </div>
+    </header>
+
+    <nav aria-label="menú principal">
+        <ul>
+            <li><a href="/index.html">Inicio</a></li>
+            <li><a href="/html/programas.html">Programas</a></li>
+            <li><a href="/html/multimedia.html">Multimedia</a></li>
+            <li><a href="/html/noticias.html">Noticias</a></li>
+            <li><a href="/html/contactanos.html">Contactanos</a></li>
+        </ul>
+
+        <div class="tema-flotante">
+            <button onclick="temaClaro()">☀️</button>
+            <button onclick="temaOscuro()">🌙</button>
+        </div>
+    </nav>
+
+
+    <main id="contenido">
+        <section>
+            <h2>Bienvenidos al Centro de Formación CIGEC</h2>
+            <p>El Centro de Formación CIGEC es una institución educativa dedicada a la formación académica y técnica, enfocada en la excelencia, la innovación y el desarrollo integral de sus estudiantes, promoviendo competencias que contribuyen al progreso social y profesional.</p>
+        </section>
+
+        <section>
+            <h2>Programas Destacados</h2>
+            <ul>
+                <li>Analisis y Desarrollo de Software</li>
+                <li>Marketing Digital</li>
+                <li>Seguridad Digital</li>
+                <li>Contabilización de Operaciones Comerciales y Financieras</li>
+            </ul>
+
+            <a href="/html/programas.html">Conoce mas sobre nuestros programas disponibles 👈</a>
+        </section>
+
+        <section>
+            <h2>Noticias y Novedades</h2>
+            <p>Inscripciones abiertas para el próximo periodo académico.</p>
+            <p>Nuevos cursos disponibles.</p>
+            <a href="/html/noticias.html">ver novedades y noticias 👈</a>
+        </section>
+        <section>
+            <h2>Conoce mas sobre nosotros</h2>
+            <p>En el Centro de Formación CIGEC encontrarás una institución comprometida con la formación integral,
+            la innovación y el desarrollo de competencias académicas y técnicas orientadas al futuro.</p>
+            <a href="/html/sena.html">¿Quienes somos? 👈</a>
+        </section>
+
+        <section>
+            <h2 class="cuadro">
+                <img src="/img/icono.png" alt="Logo SENA">Asistente CIGEC
+            </h2>
+
+            <div>
+                <input type="text" id="mensaje" placeholder="Escribe tu búsqueda..." />
+                <button id="enviar">Buscar</button>
+                <div id="chatBox"></div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Centro de Formación CIGEC</p>
+    </footer>
+    <script src="/js/tema.js"></script>
+    <script src="/js/index.js"></script>
+    <script src="/js/asistente.js"></script>
+</body>
+</html>
