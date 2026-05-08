@@ -1,11 +1,11 @@
-/* RESET */
+/* reset */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* PALETA INSTITUCIONAL */
+/* paleta */
 :root {
     --verde-base: #2f8f2f;
     --verde-claro: #4caf50;
@@ -20,7 +20,7 @@
     --focus: #ffcc66;
 }
 
-/* BODY */
+/* body */
 body {
     font-family: "Segoe UI", Arial, sans-serif;
     background: var(--gris-fondo);
@@ -29,19 +29,18 @@ body {
     font-size: 16px;
 }
 
-/* HEADER */
+/* header */
 header {
-    background: linear-gradient(90deg, var(--verde-suave), var(--blanco));
-    border-bottom: 3px solid var(--verde-base);
-
     display: flex;
     justify-content: space-between;
     align-items: center;
 
     padding: 12px 24px;
+    background: linear-gradient(90deg, var(--verde-suave), var(--blanco));
+    border-bottom: 3px solid var(--verde-base);
 }
 
-/* LOGO + TITULO */
+/* logo */
 header div:first-child {
     display: flex;
     align-items: center;
@@ -59,14 +58,14 @@ header h1 {
     color: var(--verde-base);
 }
 
-/* USUARIO + BOTÓN */
+/* botones */
 header div:last-child {
     display: flex;
     align-items: center;
     gap: 10px;
 }
 
-/* BOTONES */
+/* boton general */
 button {
     background: linear-gradient(180deg, var(--verde-claro), var(--verde-base));
     border: none;
@@ -77,7 +76,7 @@ button {
 
     border-radius: 5px;
     cursor: pointer;
-    transition: all 0.2s ease;
+    transition: 0.2s;
 }
 
 button:hover {
@@ -85,7 +84,7 @@ button:hover {
     transform: translateY(-1px);
 }
 
-/* FOCO TECLADO */
+/* focus */
 button:focus,
 nav a:focus,
 input:focus {
@@ -93,7 +92,7 @@ input:focus {
     outline-offset: 2px;
 }
 
-/* NAV */
+/* nav */
 nav {
     background: linear-gradient(90deg, var(--verde-base), var(--verde-claro));
 
@@ -130,7 +129,7 @@ nav a.active {
     border-bottom: 3px solid white;
 }
 
-/* BOTONES TEMA */
+/* tema */
 .tema-flotante {
     position: absolute;
     right: 15px;
@@ -150,15 +149,9 @@ nav a.active {
 
     background: rgba(255,255,255,0.15);
     color: white;
-
-    cursor: pointer;
 }
 
-.tema-flotante button:hover {
-    background: rgba(255,255,255,0.3);
-}
-
-/* MENSAJE */
+/* mensaje */
 #mensajeLogout {
     text-align: center;
     background: #fff3cd;
@@ -166,30 +159,32 @@ nav a.active {
     padding: 10px;
 }
 
-/* MAIN */
+/* main */
 main {
     max-width: 1000px;
     margin: 24px auto;
     padding: 0 16px;
 }
 
-/* SECCIONES */
+/* section */
 section {
     background: var(--blanco);
     border: 1px solid var(--gris-borde);
+
     padding: 22px;
     border-radius: 8px;
     margin-bottom: 15px;
+
     box-shadow: 0 2px 6px rgba(0,0,0,0.05);
 }
 
-/* TITULOS */
+/* titulos */
 h2 {
     color: var(--verde-base);
     margin-bottom: 10px;
 }
 
-/* PROGRAMAS */
+/* programas */
 section div {
     background: white;
     border: 1px solid var(--gris-borde);
@@ -222,10 +217,10 @@ input[type="radio"] {
     transform: scale(1.1);
 }
 
-/* BOTÓN INSCRIBIR (ARREGLADO) */
+/* boton programa */
 #btnPrograma {
     display: inline-block;
-    width: auto;              /* 👈 ya NO 100% */
+    width: auto;
     min-width: 160px;
 
     margin: 15px auto 0;
@@ -239,7 +234,6 @@ input[type="radio"] {
 
     font-size: 0.95rem;
     cursor: pointer;
-    transition: 0.2s;
 }
 
 #btnPrograma:hover {
@@ -247,17 +241,19 @@ input[type="radio"] {
     background: linear-gradient(180deg, var(--verde-base), #256f25);
 }
 
-/* FOOTER */
+/* footer */
 footer {
     text-align: center;
     padding: 15px;
     margin-top: 20px;
+
     font-size: 0.85rem;
     color: #666;
 }
 
-/* RESPONSIVE */
+/* responsive */
 @media (max-width: 600px) {
+
     header {
         flex-direction: column;
         align-items: flex-start;
@@ -275,9 +271,18 @@ footer {
         justify-content: center;
         margin-top: 8px;
     }
+
+    section div {
+        padding: 12px;
+    }
+
+    #btnPrograma {
+        width: 100%;
+        max-width: 220px;
+    }
 }
 
-/* TEMA OSCURO */
+/* oscuro */
 body.oscuro {
     background: #121212;
     color: #eaeaea;
@@ -301,12 +306,4 @@ body.oscuro footer {
     background: #1a1a1a;
     color: #ccc;
     border-top: 1px solid #2a2a2a;
-}
-
-body.oscuro input,
-body.oscuro select,
-body.oscuro textarea {
-    background: #2a2a2a;
-    color: #fff;
-    border-color: #444;
 }

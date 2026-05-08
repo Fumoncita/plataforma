@@ -54,7 +54,7 @@ header h1 {
     font-weight: 600;
 }
 
-/* botones tema */
+/* tema */
 .tema-flotante {
     display: flex;
     gap: 8px;
@@ -141,7 +141,7 @@ button {
     transition: 0.2s;
 }
 
-/* botón acceder */
+/* aceptar */
 #aceptar {
     background: linear-gradient(180deg, var(--verde-claro), var(--verde-base));
     color: white;
@@ -151,7 +151,7 @@ button {
     background: linear-gradient(180deg, var(--verde-base), #2f6f2f);
 }
 
-/* botón registrar */
+/* registrar */
 #registrate {
     background: #eaeaea;
     color: #333;
@@ -162,7 +162,7 @@ button {
     background: #ddd;
 }
 
-/* mensaje login */
+/* mensaje */
 #mensajeLogin {
     font-size: 0.9rem;
     text-align: center;
@@ -178,47 +178,57 @@ footer {
 
     margin-top: 40px;
 }
-/* TEMA CLARO (default)*/
-body.claro {
-    background: var(--gris-fondo);
-    color: var(--texto);
-}
 
-/*  TEMA OSCURO */
+/* tema oscuro */
 body.oscuro {
     background: #121212;
     color: #eaeaea;
 }
 
-/* secciones en oscuro */
 body.oscuro section {
     background: #1e1e1e;
     border-color: #2a2a2a;
 }
 
-/* header en oscuro */
 body.oscuro header {
     background: linear-gradient(90deg, #1b2b1b, #111);
     border-bottom: 3px solid var(--verde-base);
 }
 
-/* nav en oscuro */
-body.oscuro nav {
-    background: linear-gradient(90deg, #1f3a1f, #1b2b1b);
-}
-
-/* footer en oscuro */
 body.oscuro footer {
     background: #1a1a1a;
     color: #ccc;
     border-top: 1px solid #2a2a2a;
 }
 
-/* inputs en oscuro */
 body.oscuro input,
 body.oscuro select,
 body.oscuro textarea {
     background: #2a2a2a;
     color: #fff;
     border-color: #444;
+}
+
+/* responsive */
+@media (max-width: 600px) {
+
+    main {
+        max-width: 95%;
+        margin: 30px auto;
+        padding: 20px;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    button {
+        width: 100%;
+    }
 }

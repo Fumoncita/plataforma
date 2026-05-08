@@ -1,13 +1,11 @@
-/* ================= RESET ================= */
-/* Quita márgenes y normaliza estilos */
+/* reset */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* ================= PALETA ================= */
-/* Colores principales del sistema */
+/* paleta */
 :root {
     --verde-base: #2f8f2f;
     --verde-claro: #4caf50;
@@ -20,14 +18,14 @@
     --blanco: #ffffff;
 }
 
-/* ================= BODY ================= */
+/* body */
 body {
     font-family: "Segoe UI", Arial, sans-serif;
     background: var(--gris-fondo);
     color: var(--texto);
 }
 
-/* ================= HEADER ================= */
+/* header */
 header {
     display: flex;
     justify-content: space-between;
@@ -38,7 +36,7 @@ header {
     border-bottom: 2px solid var(--verde-base);
 }
 
-/* logo y título */
+/* logo */
 header div:first-child {
     display: flex;
     align-items: center;
@@ -55,7 +53,7 @@ header h1 {
     font-weight: 600;
 }
 
-/* usuario y botón */
+/* usuario */
 header div:last-child {
     display: flex;
     align-items: center;
@@ -80,8 +78,7 @@ header div:last-child {
     background: #256f25;
 }
 
-/* ================= NAV ================= */
-/* menú centrado */
+/* nav */
 nav {
     display: flex;
     justify-content: center;
@@ -93,7 +90,7 @@ nav {
     background: linear-gradient(90deg, var(--verde-base), var(--verde-claro));
 }
 
-/* lista del menú */
+/* menu */
 nav ul {
     display: flex;
     gap: 20px;
@@ -107,13 +104,11 @@ nav a {
     font-weight: 500;
 }
 
-/* hover links */
 nav a:hover {
     text-decoration: underline;
 }
 
-/* ================= TEMA ================= */
-/* botones ☀️ 🌙 en la esquina derecha */
+/* tema */
 .tema-flotante {
     position: absolute;
     right: 20px;
@@ -134,14 +129,14 @@ nav a:hover {
     color: white;
 }
 
-/* ================= MAIN ================= */
+/* main */
 main {
     max-width: 1000px;
     margin: 20px auto;
     padding: 0 15px;
 }
 
-/* secciones */
+/* section */
 section {
     background: var(--blanco);
     padding: 15px;
@@ -150,7 +145,7 @@ section {
     margin-bottom: 15px;
 }
 
-/* programas */
+/* programa */
 .programa {
     margin-top: 10px;
     padding: 8px 0;
@@ -163,7 +158,7 @@ section {
     color: var(--verde-base);
 }
 
-/* imágenes */
+/* imagenes */
 .grid-imagenes {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
@@ -200,7 +195,7 @@ section {
     border-radius: 6px;
 }
 
-/* ================= FOOTER ================= */
+/* footer */
 footer {
     text-align: center;
     padding: 15px;
@@ -209,7 +204,7 @@ footer {
     border-top: 1px solid var(--gris-borde);
 }
 
-/* ================= TEMA OSCURO ================= */
+/* tema oscuro */
 body.oscuro {
     background: #121212;
     color: #eaeaea;
@@ -235,10 +230,28 @@ body.oscuro footer {
     border-top: 1px solid #2a2a2a;
 }
 
-body.oscuro input,
-body.oscuro select,
-body.oscuro textarea {
-    background: #2a2a2a;
-    color: #fff;
-    border-color: #444;
+/* responsive */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .tema-flotante {
+        position: static;
+        transform: none;
+        justify-content: center;
+        margin-top: 8px;
+    }
+
+    .grid-videos iframe {
+        height: 200px;
+    }
 }

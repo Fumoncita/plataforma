@@ -88,9 +88,9 @@ body > div h1 {
     color: var(--verde-base);
 }
 
-/* MAIN MÁS REDUCIDO */
+/* MAIN */
 main {
-    max-width: 520px;   /* 👈 más pequeño */
+    max-width: 520px;
     margin: 20px auto;
     padding: 0 12px;
 }
@@ -118,14 +118,14 @@ label {
     font-weight: 600;
 }
 
-/* INPUTS MÁS PEQUEÑOS */
+/* INPUTS */
 input,
 select {
     padding: 8px;
     border: 1px solid var(--gris-borde);
     border-radius: 6px;
 
-    width: 85%;          /* 👈 más reducido */
+    width: 85%;
     margin: 0 auto;
 
     font-size: 0.9rem;
@@ -138,12 +138,12 @@ select:focus {
     box-shadow: 0 0 0 2px rgba(63, 143, 63, 0.15);
 }
 
-/* BOTÓN MÁS PEQUEÑO */
+/* BOTÓN */
 button#inscribir {
     display: block;
     margin: 14px auto;
 
-    width: 55%;          /* 👈 más pequeño aún */
+    width: 55%;
     max-width: 180px;
 
     background: linear-gradient(180deg, var(--verde-claro), var(--verde-base));
@@ -206,4 +206,27 @@ body.oscuro textarea {
     background: #2a2a2a;
     color: #fff;
     border-color: #444;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    main {
+        max-width: 95%;
+    }
+
+    input,
+    select {
+        width: 100%;
+    }
+
+    button#inscribir {
+        width: 80%;
+    }
 }

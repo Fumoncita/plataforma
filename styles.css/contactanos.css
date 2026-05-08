@@ -1,13 +1,11 @@
-/* ================= RESET ================= */
-/* Limpia estilos por defecto del navegador */
+/* reset */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* ================= PALETA INSTITUCIONAL ================= */
-/* Colores base del sistema */
+/* colores */
 :root {
     --verde-base: #3f8f3f;
     --verde-claro: #6fbf73;
@@ -20,14 +18,14 @@
     --blanco: #ffffff;
 }
 
-/* ================= BODY ================= */
+/* body */
 body {
     font-family: "Segoe UI", Arial, sans-serif;
     background: var(--gris-fondo);
     color: var(--texto);
 }
 
-/* ================= HEADER ================= */
+/* header */
 header {
     background: linear-gradient(90deg, var(--verde-suave), var(--blanco));
     border-bottom: 2px solid var(--verde-base);
@@ -39,7 +37,7 @@ header {
     padding: 8px 16px;
 }
 
-/* logo + título */
+/* logo */
 header div {
     display: flex;
     align-items: center;
@@ -56,18 +54,18 @@ header h1 {
     font-weight: 600;
 }
 
-/* ================= NAV ================= */
+/* nav */
 nav {
     background: var(--verde-base);
 
     display: flex;
-    justify-content: space-between; /* menú izquierda + tema derecha */
+    justify-content: space-between;
     align-items: center;
 
     padding: 8px 16px;
 }
 
-/* menú */
+/* menu */
 nav ul {
     display: flex;
     list-style: none;
@@ -87,8 +85,7 @@ nav a:hover {
     background: rgba(255,255,255,0.15);
 }
 
-/* ================= BOTONES TEMA ================= */
-/* ☀️ 🌙 alineados a la derecha */
+/* tema */
 .tema-flotante {
     display: flex;
     gap: 6px;
@@ -106,15 +103,14 @@ nav a:hover {
     font-size: 0.9rem;
 }
 
-/* ================= MAIN ================= */
+/* main */
 main {
     max-width: 900px;
     margin: 30px auto;
     padding: 0 15px;
 }
 
-/* ================= FORMULARIO ================= */
-/* caja más pequeña y centrada */
+/* form */
 .contacto {
     max-width: 500px;
     margin: 40px auto;
@@ -126,27 +122,27 @@ main {
     box-shadow: 0 2px 10px rgba(0,0,0,0.06);
 }
 
-/* título */
+/* title */
 .contacto h2 {
     text-align: center;
     margin-bottom: 20px;
     color: var(--verde-base);
 }
 
-/* formulario */
+/* form layout */
 form {
     display: flex;
     flex-direction: column;
     gap: 15px;
 }
 
-/* grupos */
+/* group */
 .grupo {
     display: flex;
     flex-direction: column;
 }
 
-/* labels */
+/* label */
 .grupo label {
     margin-bottom: 5px;
     font-weight: 600;
@@ -177,27 +173,27 @@ form {
     border-color: var(--verde-base);
 }
 
-/* ================= BOTÓN MENSAJE (MÁS PEQUEÑO) ================= */
+/* button */
 button {
     background: linear-gradient(180deg, var(--verde-claro), var(--verde-base));
     color: white;
 
     border: none;
-    padding: 8px 12px;   /* 👈 más pequeño */
+    padding: 8px 12px;
     border-radius: 6px;
 
     cursor: pointer;
     font-size: 0.9rem;
 
-    width: fit-content;  /* 👈 no ocupa todo */
-    align-self: center;  /* 👈 centrado */
+    width: fit-content;
+    align-self: center;
 }
 
 button:hover {
     background: linear-gradient(180deg, var(--verde-base), #2f6f2f);
 }
 
-/* ================= FOOTER ================= */
+/* footer */
 footer {
     text-align: center;
     padding: 15px;
@@ -207,7 +203,7 @@ footer {
     color: #666;
 }
 
-/* ================= TEMA OSCURO ================= */
+/* dark mode */
 body.oscuro {
     background: #121212;
     color: #eaeaea;
@@ -216,7 +212,6 @@ body.oscuro {
 body.oscuro section,
 body.oscuro .contacto {
     background: #1e1e1e;
-    border-color: #2a2a2a;
 }
 
 body.oscuro header {
@@ -237,4 +232,62 @@ body.oscuro textarea {
     background: #2a2a2a;
     color: #fff;
     border-color: #444;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+
+    /* header */
+    header {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+
+    header div {
+        justify-content: center;
+    }
+
+    /* nav */
+    nav {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 8px;
+        align-items: center;
+    }
+
+    /* tema */
+    .tema-flotante {
+        justify-content: center;
+    }
+
+    /* main */
+    main {
+        margin: 15px auto;
+        padding: 0 10px;
+    }
+
+    /* form */
+    .contacto {
+        margin: 20px 10px;
+        padding: 18px;
+        width: auto;
+    }
+
+    /* inputs */
+    .grupo input,
+    .grupo textarea {
+        font-size: 1rem;
+    }
+
+    /* button */
+    button {
+        width: 100%;
+        max-width: 200px;
+    }
 }

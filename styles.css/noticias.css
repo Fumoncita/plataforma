@@ -1,11 +1,11 @@
-/* RESET */
+/* reset */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* PALETA INSTITUCIONAL*/
+/* paleta */
 :root {
     --verde-base: #2f8f2f;
     --verde-claro: #4caf50;
@@ -18,7 +18,7 @@
     --blanco: #ffffff;
 }
 
-/* BODY */
+/* body */
 body {
     font-family: "Segoe UI", Arial, sans-serif;
     background: var(--gris-fondo);
@@ -37,34 +37,32 @@ header {
     padding: 10px 20px;
 }
 
-/* LOGO + TITULO */
+/* logo */
 header div {
     display: flex;
     align-items: center;
     gap: 10px;
 }
 
-/* LOGO */
 header img {
     width: 35px;
     height: auto;
 }
 
-/* TITULO */
 header h1 {
     font-size: 1.1rem;
     font-weight: 600;
     color: var(--verde-base);
 }
 
-/* MAIN */
+/* main */
 main {
     max-width: 1000px;
     margin: auto;
     padding: 20px;
 }
 
-/* TITULO PRINCIPAL */
+/* titulo principal */
 main > h1 {
     font-size: 28px;
     color: var(--verde-base);
@@ -76,7 +74,7 @@ main > p {
     margin-bottom: 20px;
 }
 
-/* ARTICLE */
+/* article */
 article {
     background: var(--blanco);
     padding: 20px;
@@ -105,13 +103,13 @@ article p {
     margin-top: 10px;
 }
 
-/* FECHA */
+/* fecha */
 .date {
     font-size: 13px;
     color: gray;
 }
 
-/* BLOCKQUOTE */
+/* bloque cita */
 blockquote {
     background: var(--verde-suave);
     border-left: 5px solid var(--verde-base);
@@ -120,7 +118,7 @@ blockquote {
     font-style: italic;
 }
 
-/* SECCIONES */
+/* section */
 section {
     margin-bottom: 20px;
 }
@@ -134,7 +132,7 @@ section p {
     margin-bottom: 10px;
 }
 
-/* IMAGENES */
+/* imagenes */
 .image-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -150,11 +148,33 @@ section p {
     box-shadow: 0 2px 8px rgba(0,0,0,0.08);
 }
 
-/* FOOTER */
+/* footer */
 footer {
     text-align: center;
     padding: 15px;
     background: var(--blanco);
     color: #555;
     margin-top: 30px;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    article {
+        padding: 15px;
+    }
+
+    .image-grid img {
+        height: 200px;
+    }
 }

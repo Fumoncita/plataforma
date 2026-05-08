@@ -98,7 +98,7 @@ main h1 {
     color: var(--verde-base);
 }
 
-/* SUBTITULO SECCION */
+/* SUBTITULO */
 section h2 {
     text-align: center;
     color: var(--verde-base);
@@ -128,7 +128,7 @@ section {
     margin-bottom: 20px;
 }
 
-/* FORMULARIO MÁS COMPACTO */
+/* FORM */
 form {
     display: flex;
     flex-direction: column;
@@ -200,12 +200,10 @@ tbody tr:nth-child(even) {
     background: #f2f2f2;
 }
 
-/* =========================
-   BOTÓN PDF (ROJO + CENTRADO FIX)
-========================= */
+/* BOTÓN PDF */
 .acciones-tabla {
     display: flex;
-    justify-content: center; /* 👈 centra el botón */
+    justify-content: center;
     margin-top: 15px;
 }
 
@@ -219,14 +217,6 @@ tbody tr:nth-child(even) {
 
     cursor: pointer;
     font-weight: 600;
-    font-size: 0.95rem;
-
-    transition: 0.2s;
-}
-
-#btnPDF:hover {
-    transform: translateY(-2px);
-    background: linear-gradient(180deg, #e74c3c, #a93226);
 }
 
 /* FOOTER */
@@ -271,4 +261,39 @@ body.oscuro select {
 body.oscuro footer {
     background: #1a1a1a;
     color: #ccc;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .acciones-header {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    table {
+        font-size: 0.85rem;
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    #btnPDF {
+        width: 100%;
+        max-width: 200px;
+    }
 }
